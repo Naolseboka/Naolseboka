@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0a3d62,100:1f6feb&height=170&section=header" width="100%" alt="" />
+<img src="assets/banner.svg" width="100%" alt="Naol Seboka. From circuits to neural networks: a circuit chip whose traces feed a neural network, in black and gold." />
 
 <div align="center">
 
@@ -6,15 +6,15 @@
 
 ### Software Engineer | AI/ML Engineer | LLM Evaluation | Cybersecurity
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=1F6FEB&center=true&vCenter=true&width=640&lines=I+build+machine-learning+systems+end+to+end;I+evaluate+how+AI+coding+agents+really+perform;I+hunt+bugs+with+fuzzers+and+crash+triage" alt="I build machine-learning systems end to end. I evaluate how AI coding agents really perform. I hunt bugs with fuzzers and crash triage." />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=C9A84C&center=true&vCenter=true&width=640&lines=I+build+machine-learning+systems+end+to+end;I+evaluate+how+AI+coding+agents+really+perform;I+hunt+bugs+with+fuzzers+and+crash+triage" alt="I build machine-learning systems end to end. I evaluate how AI coding agents really perform. I hunt bugs with fuzzers and crash triage." />
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-naolseboka.vercel.app-111111?style=for-the-badge&logo=vercel&logoColor=white)](https://naolseboka.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-naolseboka.vercel.app-C9A84C?style=for-the-badge&logo=vercel&logoColor=black)](https://naolseboka.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Naol_Seboka-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/naol-seboka-477942360)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:naolseboka@gmail.com)
 
 </div>
 
----
+<img src="assets/divider.svg" width="100%" alt="" />
 
 ### About me
 
@@ -30,18 +30,18 @@
 - Evaluating LLMs and AI coding agents on real software-engineering tasks
 - Writing secure, well-tested backends, using fuzzing and code review to catch bugs early
 
----
+<img src="assets/divider.svg" width="100%" alt="" />
 
 ### Featured work
 
-| Project | What it is | Built with |
-|---|---|---|
-| [**house-price-api**](https://github.com/Naolseboka/house-price-api) | Predicts California house values. The model is chosen by cross-validation against baselines (R² 0.835, typical error $31k on held-out data), served as a validated JSON API and packaged with Docker. Every change goes through an issue, a pull request and CI. | Python, scikit-learn, FastAPI, Docker, GitHub Actions |
-| [**sentinelvault**](https://github.com/Naolseboka/sentinelvault) | Identity, secrets and privileged-access platform: OAuth2, JWT, MFA and WebAuthn auth, RBAC/ABAC, an encrypted vault, a hash-chained audit log and PKI. About 252k lines of Go, built by a team of four in which I am the top contributor. | Go, Docker, Kubernetes, Terraform |
-| [**conduit**](https://github.com/Naolseboka/conduit) | Distributed workflow engine: DAG workflows, BullMQ/Redis worker pools, cron scheduling with distributed locks, analytics and audit logging. | TypeScript, Node.js, Express, React, PostgreSQL, Redis |
-| [**Ethio.gov**](https://github.com/Naolseboka/Ethio.gov) | Microservices platform for digital public services, with 20 services covering identity, land, permits, payments and more. | Java, Kotlin, Gradle |
+<p align="center">
+  <a href="https://github.com/Naolseboka/house-price-api"><img src="assets/cards/house-price-api.svg" width="49%" alt="house-price-api: Predicts California house values. The model is chosen by cross-validation against baselines (R² 0.835, typical error $31k on held-out data), served as a validated JSON API and packaged with Docker. Every change goes through an issue, a pull request and CI. Built with Python, scikit-learn, FastAPI, Docker, GitHub Actions." /></a>
+  <a href="https://github.com/Naolseboka/sentinelvault"><img src="assets/cards/sentinelvault.svg" width="49%" alt="sentinelvault: Identity, secrets and privileged-access platform: OAuth2, JWT, MFA and WebAuthn auth, RBAC/ABAC, an encrypted vault, a hash-chained audit log and PKI. About 252k lines of Go, built by a team of four in which I am the top contributor. Built with Go, Docker, Kubernetes, Terraform." /></a>
+  <a href="https://github.com/Naolseboka/conduit"><img src="assets/cards/conduit.svg" width="49%" alt="conduit: Distributed workflow engine: DAG workflows, BullMQ/Redis worker pools, cron scheduling with distributed locks, analytics and audit logging. Built with TypeScript, Node.js, Express, React, PostgreSQL, Redis." /></a>
+  <a href="https://github.com/Naolseboka/Ethio.gov"><img src="assets/cards/Ethio.gov.svg" width="49%" alt="Ethio.gov: Microservices platform for digital public services, with 20 services covering identity, land, permits, payments and more. Built with Java, Kotlin, Gradle." /></a>
+</p>
 
----
+<img src="assets/divider.svg" width="100%" alt="" />
 
 ### Tech stack
 
@@ -153,7 +153,7 @@
 ![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 
----
+<img src="assets/divider.svg" width="100%" alt="" />
 
 ### How I work
 
@@ -161,17 +161,13 @@
 - **Measured, not claimed.** Models are compared against simple baselines on held-out data, and the README says where they fall short.
 - **End to end.** I take a project from the client conversation to a tested, containerised service.
 
----
+<img src="assets/divider.svg" width="100%" alt="" />
 
 ### Contact
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-naolseboka.vercel.app-111111?style=for-the-badge&logo=vercel&logoColor=white)](https://naolseboka.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-naolseboka.vercel.app-C9A84C?style=for-the-badge&logo=vercel&logoColor=black)](https://naolseboka.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Naol_Seboka-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/naol-seboka-477942360)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:naolseboka@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-Naolseboka-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Naolseboka)
 
-<div align="center">
-  <i>Thank you for visiting my profile.</i>
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f6feb,50:0a3d62,100:0d1117&height=110&section=footer" width="100%" alt="" />
+<a href="https://naolseboka.vercel.app"><img src="assets/footer.svg" width="100%" alt="Thank you for visiting. naolseboka.vercel.app" /></a>
